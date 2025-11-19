@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "293757294636",
+    "project_id": "homework2-f4f7d",
+    "storage_bucket": "homework2-f4f7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293757294636:android:61b75ee60952d3f1cc1989",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMNClyZfYrXKwVStekQQFx2zB5hN0oXAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293757294636:android:8bfebb8b28efe730cc1989",
+        "android_client_info": {
+          "package_name": "com.example.hw2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMNClyZfYrXKwVStekQQFx2zB5hN0oXAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

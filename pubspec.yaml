@@ -1,0 +1,32 @@
+name: message_board_app
+description: A simple Firebase message board app for homework 02.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase core (required for everything else)
+  firebase_core: ^3.8.0
+
+  # Firebase Authentication
+  firebase_auth: ^5.3.4
+
+  # Cloud Firestore (database for messages + user profiles)
+  cloud_firestore: ^5.5.1
+
+  # Basic material icons and UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
